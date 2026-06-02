@@ -1,5 +1,5 @@
 "use client";
-
+ 
 import { Send, Sparkles, Zap, Flame } from "lucide-react";
 import { useEffect, useState, useRef } from "react";
 
